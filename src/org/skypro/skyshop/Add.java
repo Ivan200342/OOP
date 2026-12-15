@@ -7,12 +7,12 @@ public class Add {
 
     public static void main(String[] args) {
         ProductBasket basket = new ProductBasket();
-        Product a = new Product("Корзинка", 60);
-        Product b = new Product("Ключ",  20);
-        Product c  = new Product("Машинка",200);
-        Product d  = new Product("Игрушка",30);
-        Product f  = new Product("Мячик",40);
-        Product g  = new Product("Стол",90);
+        SimpleProduct a = new SimpleProduct("Корзинка", 60);
+        FixPriceProduct b = new FixPriceProduct("Ключ");
+        DiscountedProduct c  = new DiscountedProduct("Машинка",200, 15);
+        SimpleProduct d  = new SimpleProduct("Игрушка",30);
+        DiscountedProduct f  = new DiscountedProduct("Мячик",40, 10);
+        SimpleProduct g  = new SimpleProduct("Стол",90);
 
         System.out.println( "Метод productInBasket");
         basket.productInBasket(a);
@@ -26,6 +26,7 @@ public class Add {
 
         System.out.println("Метод contentsBasket");
         basket.contentsBasket();
+        basket.specialProduct();
 
         System.out.println("Метод searchingProductInCart");
         boolean isFound = basket.searchingProductInCart("Ключ");

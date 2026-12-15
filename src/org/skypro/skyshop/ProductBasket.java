@@ -56,6 +56,15 @@ public class ProductBasket {
             System.out.println(basket[i]);
         }
     }
+    public void  specialProduct(){
+        int specialProduct = 0;
+        for(Product product : basket){
+            if(product.isSpecial()){
+                specialProduct++;
+            }
+        }
+        System.out.println("Специальных товаров : " + specialProduct);
+    }
 
 
 
