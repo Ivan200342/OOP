@@ -17,7 +17,7 @@ public class ProductBasket {
                     return;
                 }
             }
-        System.out.println("Увы но карзина переролнена, часть товара не поместилась");
+        System.out.println("Увы но корзина переполнена, часть товара не поместилась");
     }
     public int totalCostBasket() {
         int total = 0;

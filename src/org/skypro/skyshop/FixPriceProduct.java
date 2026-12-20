@@ -13,7 +13,7 @@ public class FixPriceProduct extends Product {
     }
     private static final int FIXED_PRICE = 30;
     public String toString(){
-        return  this.productName + ": " + "Фиксорованная цена " + FIXED_PRICE;
+        return  this.productName + ": " + "Фиксированная цена " + FIXED_PRICE;
     }
     @Override
     public boolean isSpecial() {
