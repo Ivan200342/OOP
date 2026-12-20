@@ -17,7 +17,7 @@ public class DiscountedProduct extends Product {
         return costProduct * (100 - discount) / 100;
     }
     public String toString(){
-        return " Имя продукта со скидкой " + this.productName + ": " + "Стоимость " + getCostProduct() + " скидка " + this.discount + "%";
+        return  this.productName + ": " + getCostProduct() + " " + this.discount + "%";
     }
     @Override
     public boolean isSpecial() {

@@ -1,18 +1,19 @@
 package org.skypro.skyshop;
 
 public class FixPriceProduct extends Product {
-    final String productName;
 
     public FixPriceProduct(String productName){
         super(productName);     // Немного не понимаю
-        this.productName = productName;
     }
+
+
+    @Override
     public int getCostProduct (){
-        return costProduct;
+        return FIXED_PRICE;
     }
-    private static final int costProduct = 30;
+    private static final int FIXED_PRICE = 30;
     public String toString(){
-        return " Имя продукта с фиксированной ценой " + this.productName + ": " + "Фиксорованная цена " + costProduct;
+        return  this.productName + ": " + "Фиксорованная цена " + FIXED_PRICE;
     }
     @Override
     public boolean isSpecial() {

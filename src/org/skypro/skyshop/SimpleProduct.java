@@ -14,7 +14,7 @@ public SimpleProduct(String productName,int costProduct){
         return costProduct;
     }
     public String toString(){
-        return " Имя продукта " + this.productName + ": " + "Стоимость " + this.costProduct;
+        return  this.productName + ": " + this.costProduct;
     }
     @Override
     public boolean isSpecial() {

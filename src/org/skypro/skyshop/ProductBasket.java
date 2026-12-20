@@ -36,7 +36,7 @@ public class ProductBasket {
             }
             System.out.println(basket[i]);
         }
-        System.out.println( "Итого: общая стоимоть корзины " + totalCostBasket() );
+        System.out.println( "Итого: " + totalCostBasket() );
     }
     public boolean searchingProductInCart( String productName){
         if(productName == null){
@@ -63,7 +63,7 @@ public class ProductBasket {
                 specialProduct++;
             }
         }
-        System.out.println("Специальных товаров : " + specialProduct);
+        System.out.println("Специальных товаров: " + specialProduct);
     }
 
 

@@ -1,7 +1,7 @@
 package org.skypro.skyshop;
 
 public abstract class Product {
-    protected final String productName;
+    protected String productName;
 
 
     public String getProductName() {
