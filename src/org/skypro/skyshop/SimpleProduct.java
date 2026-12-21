@@ -20,4 +20,5 @@ public SimpleProduct(String productName,int costProduct){
     public boolean isSpecial() {
         return false;
     }
+
 }
