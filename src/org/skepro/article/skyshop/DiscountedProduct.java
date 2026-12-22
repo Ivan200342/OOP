@@ -1,4 +1,4 @@
-package org.skypro.skyshop;
+package org.skepro.article.skyshop;
 
 public class DiscountedProduct extends Product {
     private final int costProduct;

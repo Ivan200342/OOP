@@ -1,4 +1,4 @@
-package org.skypro.skyshop;
+package org.skepro.article.skyshop;
 
 import org.skepro.article.Searchable;
 

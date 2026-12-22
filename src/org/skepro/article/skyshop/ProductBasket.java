@@ -1,6 +1,5 @@
-package org.skypro.skyshop;
+package org.skepro.article.skyshop;
 
-import java.lang.reflect.Array;
 import java.util.Arrays;
 
 public class ProductBasket {

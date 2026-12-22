@@ -1,4 +1,4 @@
-package org.skypro.skyshop;
+package org.skepro.article.skyshop;
 
 public class FixPriceProduct extends Product {
 

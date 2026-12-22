@@ -20,7 +20,7 @@ public final class Article implements Searchable {
     }
     @Override
     public String searchTerm(){
-        return textArticle;
+        return titleArticle + " " + textArticle;
     }
     @Override
     public String typeContent(){
